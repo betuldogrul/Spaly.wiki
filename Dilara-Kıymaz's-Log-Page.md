@@ -1,3 +1,4 @@
+# Dilara Kıymaz's Log Page
 As a group member i contrubuted all the group meetings. Other than that:
 ***
 10 Feb 2022 - Research for our project subject
